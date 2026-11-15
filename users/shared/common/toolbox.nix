@@ -66,7 +66,8 @@ in
     # productivity
     taskwarrior3
     pkgs-unstable.opencode
-    pkgs-unstable.gemini-cli
+    pkgs-unstable.antigravity-cli
+    pkgs-unstable.claude-code
   ];
 
   # A modern replacement for ‘ls’

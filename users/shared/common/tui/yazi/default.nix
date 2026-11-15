@@ -20,8 +20,7 @@ in
 
       opener = {
         edit = [
-          # { run = "nvim \"$@\""; block = true; for = "unix"; desc = "Edit with Neovim"; }
-          { run = "hx \"$@\""; block = true; for = "unix"; desc = "Edit with Helix"; }
+          { run = "vim \"$@\""; block = true; for = "unix"; desc = "Edit with Vim"; }
         ];
         open = [
           { run = "xdg-open \"$@\""; desc = "Open with default app"; for = "unix"; }
@@ -47,8 +46,8 @@ in
         { on = [ "<C-s>" ]; run = "search fd"; desc = "Search files by name"; }
         # Press 'Ctrl+f' to search inside file contents
         { on = [ "<C-f>" ]; run = "search rg"; desc = "Search file contents"; }
-        # Press 'e' to edit file with helix
-        { on = [ "e" ]; run = "shell 'hx \"$1\"' --block --confirm"; desc = "Edit with Helix"; }
+        # Press 'e' to edit file with vim
+        { on = [ "e" ]; run = "shell 'vim \"$1\"' --block --confirm"; desc = "Edit with Vim"; }
         # Press 'Shift+Y' to copy file to clipboard
         { on = [ "Y" ]; run = "shell 'wl-copy < \"$1\"' --confirm"; desc = "Copy file to clipboard"; }
       ];
