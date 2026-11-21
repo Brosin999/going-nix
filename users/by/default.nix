@@ -12,5 +12,6 @@
     "${inputs.self}/users/shared/common"
     "${inputs.self}/users/shared/gui"
     ./stoken.nix
+    ./apps.nix
   ];
 }
