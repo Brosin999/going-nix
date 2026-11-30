@@ -68,5 +68,6 @@
     "git.openRepositoryInParentFolders": "always",
     "workbench.colorTheme": "astronautz",
     "rust-analyzer.cargo.features": "all",
+    "rust-analyzer.inlayHints.implicitDrops.enable": false,
     "dev.containers.mountWaylandSocket": false
 }
